@@ -43,6 +43,7 @@ GitHub-brukernavn til teamet. Bruk dem ved @-omtaler, reviewer-forslag og CODEOW
 
 - Ikke bruk `!!` i produksjonskode. Kast en feil med en beskrivende feilmelding i stedet, for eksempel `?: error("Mangler ...")` eller `requireNotNull(x) { "..." }`.
 - `!!` er greit i tester.
+- Bruk named arguments når du kaller funksjoner og konstruktører, for eksempel `opprett(behandlingId = id, saksbehandler = ident)`.
 
 ## Commits og PR-er
 
