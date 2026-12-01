@@ -56,3 +56,5 @@ GitHub-brukernavn til teamet. Bruk dem ved @-omtaler, reviewer-forslag og CODEOW
 - Kjør `./gradlew spotlessApply` (backend) eller `yarn lint` (frontend) før commit
 
 Ved endringer i søknadsflyt eller nye søknadsfelt: les [docs/agent/dataflyt-soknad.md](docs/agent/dataflyt-soknad.md).
+
+Ved endringer i ROAH-vilkår (reise ved oppstart, avslutning og hjemreise): les [docs/agent/vilkar-roah.md](docs/agent/vilkar-roah.md).
