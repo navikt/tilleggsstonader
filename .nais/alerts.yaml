@@ -84,7 +84,7 @@ spec:
             action: "Hvis oppgave har blitt flyttet til en ukjent enhet kan det opprettes ny oppgave gjennom TS-sak sin swagger."
           labels:
             namespace: tilleggsstonader
-            severity: critical
+            severity: warning
             alert_type: custom
             repeat_interval: daglig
 
