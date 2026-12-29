@@ -1,8 +1,8 @@
 {
   "collection": "nav-pilot",
-  "version": "2026.12.28-005402-ffea3d6",
+  "version": "2026.12.28-225452-d316463",
   "scope": "repo",
-  "source_sha": "ffea3d667caf31e3b2520bfaccb4d9b049dc4938",
+  "source_sha": "d05c8d0f366dbe711cd8369981a5c8f124b27232",
   "installed_at": "2026-06-01T13:35:34Z",
   "files": [
     {
@@ -62,13 +62,13 @@
     },
     {
       "path": ".github/instructions/cplt-sandbox.instructions.md",
-      "hash": "1bdc91c4acca0f19",
-      "revision": "21e92e37dd2358eaf5e73aacbf9c59e43f00e580"
+      "hash": "3f481cf344f74f01",
+      "revision": "d05c8d0f366dbe711cd8369981a5c8f124b27232"
     },
     {
       "path": ".github/instructions/deliberate-ai-use.instructions.md",
-      "hash": "a0f816ce098e9c6e",
-      "revision": "627057592bf7c2bf2d9e9078c97e43b6fb8de72b"
+      "hash": "03521fdce4bba50e",
+      "revision": "d05c8d0f366dbe711cd8369981a5c8f124b27232"
     },
     {
       "path": ".github/instructions/docker.instructions.md",
@@ -97,8 +97,8 @@
     },
     {
       "path": ".github/instructions/output-style.instructions.md",
-      "hash": "02de78cdde7bbc37",
-      "revision": "627057592bf7c2bf2d9e9078c97e43b6fb8de72b"
+      "hash": "6cddf177344976fa",
+      "revision": "d05c8d0f366dbe711cd8369981a5c8f124b27232"
     },
     {
       "path": ".github/instructions/security-core.instructions.md",
@@ -107,13 +107,13 @@
     },
     {
       "path": ".github/instructions/security-owasp.instructions.md",
-      "hash": "2b46ac936bb39bc5",
-      "revision": "c621f0a5e67c0e8a0cb6ad6f167ea7c74782e52d"
+      "hash": "d635a962f2495c1c",
+      "revision": "d05c8d0f366dbe711cd8369981a5c8f124b27232"
     },
     {
       "path": ".github/instructions/testing.instructions.md",
-      "hash": "925032d6de1e3ed9",
-      "revision": "c621f0a5e67c0e8a0cb6ad6f167ea7c74782e52d"
+      "hash": "b0d39acb7dcef3ce",
+      "revision": "d05c8d0f366dbe711cd8369981a5c8f124b27232"
     },
     {
       "path": ".github/skills/ai-news-research/",
